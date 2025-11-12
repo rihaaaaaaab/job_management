@@ -26,3 +26,6 @@ yarn-error.log
 /.vscode
 /.zed
 /.github
+
+# Docker
+docker-compose.override.yml
